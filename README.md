@@ -1,2 +1,2 @@
 # colinha-git-hub
-colinha simp´les git hub
+colinha simples git hub
